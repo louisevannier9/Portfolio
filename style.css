@@ -1,21 +1,78 @@
 :root{
-    --primary-color:#4e2808;
-    --secondary-color: #a9806e;
+    --primary-color:#241ed7;
+    --secondary-color: #21386b;
     --a-color: white;
+    --button-color: white;
+}
+
+@media screen and (max-widht: 900px){
+    .column{
+        width: 50%;
+    }
+}
+
+@media screen and (max-width: 600px){
+    .column{
+        width: 100%;
+    }
+}
+
+.main{
+    max-width: 1000px;
+    margin: auto;
+}
+
+h1{
+    font-size: 50px;
+    word-break: break-all;
+}
+
+.row{
+    margin:8px -16px;
+
+
+    column{
+        padding: 8px;
+        float:left;
+        width: 25%;
+    }
+
+    &::after{
+        content:"";
+        display: table;
+        clear: both;
+    }
+}
+
+.content{
+    background-color: #ffffff;
+    padding: 10px;
+}
+
+@media (max-width: 768px) {
 
 }
 
 body{
     margin:0;
-    padding:0;
-    background-color: bisque;
-
-
-    
+    padding:20px;
+    background-color:#f1f1f1;
+    font-family: Arial;
 }
 
 header{
     height: 500px;
+    border:solid;
+    border-color: black;
+
+    .container-top{
+        width: 550px;
+        border:solid;
+        border-color: rgb(154, 7, 7);
+        display: flex;
+        align-items: flex-start;
+        justify-content:center;
+    }
 
     .bar-nav{
         width: 550px;
@@ -26,6 +83,8 @@ header{
         padding:0;
         overflow: hidden;
         background-color: var(--primary-color);
+        border-bottom-right-radius: 80px 80px;
+        border-bottom-left-radius: 80px 80px;
 
             li{
                 float: left;
@@ -39,18 +98,27 @@ header{
                 
                     &:hover{
                         background-color: var(--secondary-color);
-
                     }
                 }
             }
         }
     }
-    
 
-    
+    .contact-button{
+        width: 100px;
+        height: 40px;
+        margin: 10px;
+        font-family: monospace;
+        border-radius: 50px;
+        border: 2px solid rgb(206,206,206);
+        background-color: var(--button-color);
+        box-shadow: inset 4px 4px 10px #bcbcbc,
+                    inset -4px -4px 10px #ffffff;
+        
+    }
 
     .hero-picture{
-        background-image: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)), url("assets/Bettyboop.jpg");
+        background-image: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)), url("assets/M-st-M.jpg");
         height: 50vh;
         background-position: center;
         background-repeat: repeat-x;
@@ -59,12 +127,34 @@ header{
     }
 
     .hero-text{
-        text-align: center;
+        text-align: left;
         position:absolute;
         top: 50%;
         left: 50%;
         transform: translate(-50%, -50%);
-        color: black;
+        color: white;
     }
+
     
+}
+
+
+
+
+
+    
+
+
+
+
+    
+footer {
+    position: fixed;
+    bottom:0;
+    width:100%;
+
+    .bottom-box{
+        width: 100%;
+
+    }
 }
